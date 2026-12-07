@@ -1,11 +1,12 @@
-# Cloud & AI Architecture, FinOps & ROI Pre-Sales Studio
+# Azure & Multicloud AI FinOps, TCO/ROI & Architecture Studio
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Multicloud](https://img.shields.io/badge/Multicloud-AWS%20%7C%20Azure%20%7C%20GCP-0284c7)](#comparativo-multicloud)
+[![CI](https://github.com/GabrielPVCau/azure-multicloud-ai-finops-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielPVCau/azure-multicloud-ai-finops-studio/actions/workflows/ci.yml)
+[![Multicloud](https://img.shields.io/badge/Multicloud-Azure%20%7C%20AWS%20%7C%20GCP-0284c7)](#comparativo-multicloud)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate)](./LICENSE)
 
-> **Ferramenta Interativa de Pré-Vendas Técnicas & Arquitetura de Soluções:** compara **AWS, Azure e GCP** + **Build vs. Managed LLMs**, calcula **TCO (12 meses), Economia Líquida, Payback e ROI**, e gera automaticamente **Diagrama de Arquitetura (Mermaid)** e **Proposta Executiva** (Escopo, Riscos e Premissas).
+> **Engenharia de IA & FinOps Multicloud (Azure, AWS & GCP):** compara **Azure AI Foundry / Azure OpenAI, AWS Bedrock e GCP Vertex AI** + **Build vs. Managed LLMs**, calcula **TCO (12 meses), Economia Líquida, Payback e ROI**, e gera automaticamente **Diagrama de Arquitetura (Mermaid)** e **Especificação Executiva** (Escopo, Riscos e Premissas).
 
 ---
 
@@ -49,8 +50,8 @@ flowchart LR
 
 ### Localmente (Python 3.11+)
 ```bash
-git clone https://github.com/GabrielPVCau/cloud-ai-architecture-roi-studio.git
-cd cloud-ai-architecture-roi-studio
+git clone https://github.com/GabrielPVCau/azure-multicloud-ai-finops-studio.git
+cd azure-multicloud-ai-finops-studio
 pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8001
 ```
@@ -70,5 +71,5 @@ pytest -v
 
 ## Autor
 
-**Gabriel Cau** — Arquiteto de Soluções & Pré-Vendas Técnicas (IA, Cloud & APIs)  
+**Gabriel Cau** — Engenheiro de Software & IA Generativa (Python, RAG, Agentes de IA, MCP, Azure OpenAI, Copilot Studio & Power Platform)  
 [LinkedIn](https://www.linkedin.com/in/gabrielcau/) · [GitHub](https://github.com/GabrielPVCau)
