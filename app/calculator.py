@@ -6,7 +6,6 @@ from dataclasses import dataclass
 
 from app.catalog import CLOUD_PROVIDERS, LLM_MODELS, USE_CASES
 
-
 USD_TO_BRL = 5.50
 SELF_HOSTED_GPU_MONTHLY_USD = 1450.0
 
