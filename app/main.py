@@ -13,7 +13,6 @@ from app.calculator import SimulationInput, run_finops_simulation
 from app.catalog import CLOUD_PROVIDERS, LLM_MODELS, USE_CASES
 from app.proposal_gen import generate_executive_proposal, generate_mermaid_architecture
 
-
 STATIC_INDEX = Path(__file__).resolve().parent / "static" / "index.html"
 
 app = FastAPI(

@@ -13,7 +13,7 @@ def generate_mermaid_architecture(inp: SimulationInput) -> str:
     return "\n".join(
         [
             "flowchart LR",
-            f'    U["Usuários / CRM / ERP"] --> GW["API Gateway + OAuth 2.0 / JWT"]',
+            '    U["Usuários / CRM / ERP"] --> GW["API Gateway + OAuth 2.0 / JWT"]',
             f'    GW --> APP["{cloud.compute_service}<br/>Orquestrador ({uc["name"]})"]',
             '    APP --> LGPD["Camada Guardrails LGPD<br/>PII Masking + Rate Limit"]',
             f'    LGPD --> AI["{cloud.ai_service}<br/>{model.name}"]',
@@ -35,7 +35,7 @@ def generate_executive_proposal(inp: SimulationInput, res: SimulationResult) -> 
             f"R$ {res.monthly_net_savings_brl:,.2f}/mês, payback em {payback_txt} e ROI em 12 meses de {res.roi_12m_pct}%."
         ),
         "escopo_macro": [
-            f"Semana 1–2: Technical Discovery, mapeamento AS-IS/TO-BE e PoC validada com dados mascarados (LGPD).",
+            "Semana 1–2: Technical Discovery, mapeamento AS-IS/TO-BE e PoC validada com dados mascarados (LGPD).",
             f"Semana 3–{uc['implementation_weeks']}: Deploy em {cloud.compute_service}, integração via APIs REST/Webhooks, observabilidade e Handover para Delivery.",
         ],
         "riscos_e_mitigacoes": [
